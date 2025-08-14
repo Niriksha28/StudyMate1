@@ -1,0 +1,25 @@
+# Python
+__pycache__/
+*.pyc
+.pytest_cache/
+
+# Virtual env
+.venv/
+
+# Streamlit
+.streamlit/
+
+# Local data
+data/planner_state.json
+data/uploaded_pdfs/*
+!data/uploaded_pdfs/.gitkeep
+
+# OS/Editor
+.DS_Store
+.idea/
+.vscode/
+
+# Env files
+.env
+
+
